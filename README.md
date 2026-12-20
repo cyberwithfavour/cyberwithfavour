@@ -26,6 +26,7 @@ Documented cybersecurity learning journey covering foundational concepts, practi
 
 ### Education & Training
 
+- ND. Maritime and ICT Stusies - University of Benin
 - B.Eng. Computer Engineering — University of Benin
 - Cybersecurity Training — TS Academy
 - AWS Cloud Computing — Currently Learning
