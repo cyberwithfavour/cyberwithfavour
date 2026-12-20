@@ -1,6 +1,6 @@
 # Hi, I'm Favour 👋
 
-### Cybersecurity Analyst | SOC Operations | Cloud Security
+### Aspiring SOC Analyst | Vulnerabilty Assessment | Cloud Security Learner
 
 I am a Computer Engineering graduate building practical skills in cybersecurity, with a focus on Security Operations (SOC), vulnerability assessment, threat detection and cloud security.
 
